@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playable Ads Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Playable Ads Manager</h1>
+        
+        <!-- Create Project -->
+        <div class="section">
+            <h2>Create Project</h2>
+            <form id="projectForm">
+                <input type="text" id="title" placeholder="Project Title" required>
+                <textarea id="description" placeholder="Project Description"></textarea>
+                <button type="submit">Create Project</button>
+            </form>
+        </div>
+
+        <!-- Upload Asset -->
+        <div class="section">
+            <h2>Upload Asset</h2>
+            <form id="assetForm">
+                <input type="number" id="projectId" placeholder="Project ID" required>
+                <input type="file" id="assetFile" accept="video/*,image/*" required>
+                <button type="submit">Upload Asset</button>
+            </form>
+        </div>
+
+        <!-- Render Project -->
+        <div class="section">
+            <h2>Render Project</h2>
+            <form id="renderForm">
+                <input type="number" id="renderProjectId" placeholder="Project ID" required>
+                <button type="submit">Start Rendering</button>
+            </form>
+        </div>
+
+        <!-- Check Job Status -->
+        <div class="section">
+            <h2>Check Job Status</h2>
+            <form id="jobForm">
+                <input type="number" id="jobId" placeholder="Job ID" required>
+                <button type="submit">Check Status</button>
+            </form>
+        </div>
+
+        <!-- Log Analytics -->
+        <div class="section">
+            <h2>Log Analytics</h2>
+            <form id="analyticsForm">
+                <input type="number" id="analyticsProjectId" placeholder="Project ID" required>
+                <select id="eventType" required>
+                    <option value="">Select Event Type</option>
+                    <option value="play">Play</option>
+                    <option value="click">Click</option>
+                    <option value="impression">Impression</option>
+                </select>
+                <button type="submit">Log Event</button>
+            </form>
+        </div>
+
+        <!-- Results -->
+        <div class="section">
+            <h2>Results</h2>
+            <div id="results"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
